@@ -1,0 +1,62 @@
+[
+  {
+    "domain": "github.com",
+    "title": "Fix auth token refresh logic - Pull Request #142",
+    "url": "https://github.com/acme/api/pull/142",
+    "duration_minutes": 25
+  },
+  {
+    "domain": "stackoverflow.com",
+    "title": "How to handle JWT refresh tokens in Next.js middleware",
+    "url": "https://stackoverflow.com/questions/12345/jwt-refresh-nextjs",
+    "duration_minutes": 12
+  },
+  {
+    "domain": "github.com",
+    "title": "acme/api: auth/middleware.ts",
+    "url": "https://github.com/acme/api/blob/main/auth/middleware.ts",
+    "duration_minutes": 18
+  },
+  {
+    "domain": "docs.stripe.com",
+    "title": "Stripe Checkout Session - Create",
+    "url": "https://docs.stripe.com/api/checkout/sessions/create",
+    "duration_minutes": 15
+  },
+  {
+    "domain": "docs.stripe.com",
+    "title": "Stripe Webhooks - Handle events",
+    "url": "https://docs.stripe.com/webhooks",
+    "duration_minutes": 10
+  },
+  {
+    "domain": "github.com",
+    "title": "Add Stripe checkout integration - Issue #89",
+    "url": "https://github.com/acme/web/issues/89",
+    "duration_minutes": 8
+  },
+  {
+    "domain": "npmjs.com",
+    "title": "recharts - npm",
+    "url": "https://www.npmjs.com/package/recharts",
+    "duration_minutes": 5
+  },
+  {
+    "domain": "recharts.org",
+    "title": "Recharts - Getting Started",
+    "url": "https://recharts.org/en-US/guide",
+    "duration_minutes": 14
+  },
+  {
+    "domain": "linear.app",
+    "title": "Dashboard analytics - ACME-234",
+    "url": "https://linear.app/acme/issue/ACME-234",
+    "duration_minutes": 6
+  },
+  {
+    "domain": "figma.com",
+    "title": "Dashboard Charts Design Spec",
+    "url": "https://figma.com/file/abc123/Dashboard-Charts",
+    "duration_minutes": 11
+  }
+]
